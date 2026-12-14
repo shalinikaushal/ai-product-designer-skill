@@ -1,4 +1,3 @@
-
 ---
 name: ai-product-designer
 description: A senior-level AI product design skill for UX research, product strategy, competitor analysis, customer journey mapping, UX audits, product requirements, and AI-powered conversational and agentic experiences. Use when researching, evaluating, designing, or improving digital products and AI experiences.
